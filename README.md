@@ -4,13 +4,17 @@ Premium bilingual (English / Dutch) marketing site for **Huurbaken** — a ficti
 
 Primary goal: convert property-owner visitors into qualified leads via a multi-step inquiry form.
 
+**Live demo:** [https://huurbaken-website-ten.vercel.app](https://huurbaken-website-ten.vercel.app)
+
 ## Stack
 
 - Next.js 16 (App Router) + React 19
 - TypeScript
 - Tailwind CSS 4
 - next-intl (EN / NL)
+- Framer Motion
 - Lucide icons
+- Resend (inquiry email delivery)
 
 ## Brand identity
 
@@ -52,24 +56,34 @@ Primary goal: convert property-owner visitors into qualified leads via a multi-s
 
 ```bash
 npm install
+cp .env.example .env
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
 
+## Environment variables
+
+Copy `.env.example` to `.env` and fill in:
+
+| Variable | Purpose |
+|----------|---------|
+| `RESEND_API_KEY` | Resend API key |
+| `INQUIRY_TO_EMAIL` | Inbox that receives inquiry notifications |
+| `INQUIRY_FROM_EMAIL` | Sender address (`onboarding@resend.dev` for Resend test mode) |
+| `NEXT_PUBLIC_SITE_URL` | Public site URL |
+
+**Resend note:** With the test sender `onboarding@resend.dev`, email is only delivered to the Resend account email. To send to any company inbox, verify a domain in Resend and set `INQUIRY_FROM_EMAIL` to an address on that domain.
+
 ## Form backend
 
-`POST /api/inquiry` validates and logs lead payloads.
+`POST /api/inquiry` validates the multi-step inquiry payload and sends an email via Resend. The UI shows success only after a confirmed successful API response.
 
-**Production requirement:** connect the route to email (e.g. Resend) or CRM before live use. Success messaging already discloses the demo logging behaviour.
+## Deploy (Vercel)
 
-Optional env:
+1. Push the repository to GitHub.
+2. Import the project in Vercel (or run `npx vercel --prod`).
+3. Add the environment variables above in **Project → Settings → Environment Variables**.
+4. Redeploy after changing env vars.
 
-```bash
-NEXT_PUBLIC_SITE_URL=https://your-domain.example
-```
-
-## Deploy
-
-Deploy to Vercel (or any HTTPS Next.js host). Push the repository and attach the project for a live HTTPS URL.
-# huurbaken-website
+Production URL for this challenge: [https://huurbaken-website-ten.vercel.app](https://huurbaken-website-ten.vercel.app)
