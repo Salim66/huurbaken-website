@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Huurbaken Website
 
-## Getting Started
+Premium bilingual (English / Dutch) marketing site for **Huurbaken** — a fictional German company that buys rented homes and buildings directly from owners.
 
-First, run the development server:
+Primary goal: convert property-owner visitors into qualified leads via a multi-step inquiry form.
+
+## Stack
+
+- Next.js 16 (App Router) + React 19
+- TypeScript
+- Tailwind CSS 4
+- next-intl (EN / NL)
+- Lucide icons
+
+## Brand identity
+
+### Logo files
+
+| File | Use |
+|------|-----|
+| `public/logo.svg` | Full wordmark |
+| `public/logo-mark.svg` | Square mark |
+| `public/favicon.svg` | Favicon |
+
+### Colors
+
+| Token | Hex |
+|-------|-----|
+| Deep Forest Green | `#183D35` |
+| Dark Green | `#102C27` |
+| Warm Cream | `#F7F5EF` |
+| Soft White | `#FFFFFF` |
+| Muted Gold | `#C5A46D` |
+| Body Text | `#535B56` |
+
+### Fonts
+
+- **Manrope** — headings
+- **Inter** — body / UI
+
+## Pages
+
+- `/en` · `/nl` — Home
+- `/en/how-it-works` · `/nl/how-it-works`
+- `/en/about` · `/nl/about`
+- `/en/faq` · `/nl/faq`
+- `/en/contact` · `/nl/contact`
+- `/en/privacy` · `/nl/privacy`
+- `/en/imprint` · `/nl/imprint` (Impressum)
+
+## Local development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Form backend
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`POST /api/inquiry` validates and logs lead payloads.
 
-## Learn More
+**Production requirement:** connect the route to email (e.g. Resend) or CRM before live use. Success messaging already discloses the demo logging behaviour.
 
-To learn more about Next.js, take a look at the following resources:
+Optional env:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+NEXT_PUBLIC_SITE_URL=https://your-domain.example
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deploy
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Deploy to Vercel (or any HTTPS Next.js host). Push the repository and attach the project for a live HTTPS URL.
+# huurbaken-website

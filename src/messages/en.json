@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "homeTitle": "Huurbaken — Sell Your Rented Property Directly in Germany",
+    "homeDescription": "Huurbaken purchases rented apartments and residential buildings directly from owners across Germany. Request a free, non-binding property offer.",
+    "howTitle": "How It Works",
+    "howDescription": "A clear four-step process from property inquiry to a potential purchase offer and notarial transfer in Germany.",
+    "aboutTitle": "About Huurbaken",
+    "aboutDescription": "Huurbaken is a direct buyer of rented residential property in Germany — transparent, bilingual, and focused on owners.",
+    "faqTitle": "FAQ",
+    "faqDescription": "Answers for landlords considering a direct sale of tenanted residential property in Germany.",
+    "contactTitle": "Get a Free Property Offer",
+    "contactDescription": "Submit your property details for a confidential, non-binding assessment by Huurbaken.",
+    "privacyTitle": "Privacy Policy",
+    "imprintTitle": "Imprint (Impressum)"
+  },
+  "nav": {
+    "home": "Home",
+    "how": "How It Works",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "cta": "Get a Free Offer",
+    "privacy": "Privacy Policy",
+    "imprint": "Imprint"
+  },
+  "hero": {
+    "badge": "Germany · Direct residential acquisition",
+    "title": "Sell Your Rented Property. Without the Hassle.",
+    "subtitle": "We purchase rented apartments and residential buildings directly from their owners. No tenant relocation required. No unnecessary complications. Just a straightforward process.",
+    "ctaPrimary": "Get a Free Property Offer",
+    "ctaSecondary": "How It Works",
+    "trust1": "Direct buyer — not a broker",
+    "trust2": "Existing tenants can remain",
+    "trust3": "Non-binding first conversation"
+  },
+  "trust": {
+    "eyebrow": "Why owners reach out",
+    "title": "A calmer way to sell tenanted property",
+    "subtitle": "Selling a rented home does not have to mean public listings, repeated viewings, or uncertainty about tenancies.",
+    "items": [
+      {
+        "title": "Direct acquisition",
+        "body": "You speak with a buyer evaluating your property — not a marketplace of competing strangers."
+      },
+      {
+        "title": "Tenants can remain",
+        "body": "Existing residential leases are respected. A sale does not require vacant possession."
+      },
+      {
+        "title": "Personal consultation",
+        "body": "One clear conversation about location, tenancy, and your objectives for a sale."
+      },
+      {
+        "title": "Transparent process",
+        "body": "Each stage is explained before you decide whether to continue."
+      },
+      {
+        "title": "No obligation",
+        "body": "Requesting an offer starts a conversation. You are free to walk away at any time before notarisation."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "title": "Four clear steps to a decision",
+    "subtitle": "A structured path from your inquiry to exploring a potential direct purchase.",
+    "steps": [
+      {
+        "title": "Submit your property details",
+        "body": "Share basic information about location, property type, units, and occupancy."
+      },
+      {
+        "title": "Initial property assessment",
+        "body": "We review your inquiry against our residential acquisition criteria and follow up with clarifying questions."
+      },
+      {
+        "title": "Receive a purchase offer",
+        "body": "If the property is a fit, we discuss terms for a potential direct purchase — without pressure."
+      },
+      {
+        "title": "Complete the transaction",
+        "body": "When both sides agree, we outline documentation and the standard German notarial transfer (Notar)."
+      }
+    ],
+    "cta": "See the full process"
+  },
+  "why": {
+    "eyebrow": "Why sell to Huurbaken",
+    "title": "Advantages of a direct sale",
+    "subtitle": "Designed for owners who want clarity without the friction of an open-market listing.",
+    "items": [
+      {
+        "title": "No need to find individual buyers",
+        "body": "Avoid coordinating multiple inquiries, viewings, and competing bids on occupied homes."
+      },
+      {
+        "title": "Rental arrangements can continue",
+        "body": "Under German law, leases transfer with the property. We evaluate homes with tenancy in mind."
+      },
+      {
+        "title": "One direct point of contact",
+        "body": "A single counterparty from first inquiry through due diligence."
+      },
+      {
+        "title": "A straightforward sales process",
+        "body": "Clear stages, plain language, and no public portal exposure."
+      },
+      {
+        "title": "Offer without obligation",
+        "body": "Review a potential offer before deciding whether to proceed to formal steps."
+      }
+    ]
+  },
+  "properties": {
+    "eyebrow": "Property types",
+    "title": "What we consider across Germany",
+    "subtitle": "Rented residential assets — from a single apartment to multi-unit buildings and portfolios.",
+    "items": [
+      {
+        "title": "Rented apartments",
+        "body": "Individual condominium units (Eigentumswohnungen) with existing residential tenancies."
+      },
+      {
+        "title": "Apartment buildings",
+        "body": "Residential apartment buildings (Mehrfamilienhäuser) with multiple tenanted units."
+      },
+      {
+        "title": "Multi-family homes",
+        "body": "Smaller multi-unit houses held by private landlords or families."
+      },
+      {
+        "title": "Residential portfolios",
+        "body": "Multiple rented units or buildings under private or family ownership."
+      }
+    ]
+  },
+  "form": {
+    "eyebrow": "Property inquiry",
+    "title": "Get a free property offer",
+    "subtitle": "Share the essentials. Our team reviews every inquiry directly — confidential and non-binding.",
+    "bullets": [
+      "Free initial assessment",
+      "Existing tenants respected",
+      "No public listing required"
+    ],
+    "stepLabel": "Step {current} of {total}",
+    "step1": "Your details",
+    "step2": "Your property",
+    "step3": "Review & send",
+    "next": "Continue",
+    "back": "Back",
+    "name": "Full name",
+    "namePlaceholder": "Your full name",
+    "nameError": "Please enter your full name.",
+    "email": "Email address",
+    "emailPlaceholder": "name@example.com",
+    "emailError": "Please enter a valid email address.",
+    "phone": "Phone number",
+    "phonePlaceholder": "+49 …",
+    "phoneError": "Please enter a phone number so we can reach you.",
+    "address": "Property address",
+    "addressPlaceholder": "Street, house number, city (or approximate location)",
+    "addressError": "Please enter the property address or location.",
+    "propertyType": "Property type",
+    "propertyTypePlaceholder": "Select property type",
+    "propertyTypeError": "Please select a property type.",
+    "propertyTypes": [
+      "Rented apartment",
+      "Apartment building",
+      "Multi-family home",
+      "Residential portfolio",
+      "Other"
+    ],
+    "units": "Number of units",
+    "unitsPlaceholder": "e.g. 1, 6, 24",
+    "unitsError": "Please enter the number of units.",
+    "occupancy": "Current occupancy status",
+    "occupancyPlaceholder": "Select occupancy",
+    "occupancyError": "Please select occupancy status.",
+    "occupancyOptions": [
+      "Fully rented",
+      "Partially rented",
+      "Mostly vacant",
+      "Inherited / mixed situation",
+      "Prefer to discuss"
+    ],
+    "city": "City or region",
+    "cityPlaceholder": "e.g. Düsseldorf, Berlin, North Rhine-Westphalia",
+    "notes": "Additional information",
+    "notesPlaceholder": "Anything helpful about tenancy, condition, timing, or questions",
+    "consent": "I agree that Huurbaken may process the details in this form solely to respond to my property inquiry. See Privacy Policy.",
+    "consentError": "Please accept the privacy consent to continue.",
+    "consentLink": "Privacy Policy",
+    "submit": "Request free offer",
+    "submitting": "Sending…",
+    "successTitle": "Thank you — your inquiry was received.",
+    "successBody": "Our acquisition team will review your details and contact you. This conversation is non-binding. (Demo: submissions are logged by the API; connect email/CRM before production.)",
+    "error": "Something went wrong. Please try again.",
+    "fullPageLink": "Open the full inquiry form",
+    "regionsTitle": "Prefer to start with a region?",
+    "regionsHint": "Select a region to pre-fill the location field.",
+    "regions": [
+      "North Rhine-Westphalia (NRW)",
+      "Lower Saxony",
+      "Berlin & Brandenburg",
+      "Hamburg & North",
+      "Rhine-Main & Hesse",
+      "Bavaria & Baden-Württemberg",
+      "Other German region"
+    ]
+  },
+  "faqPreview": {
+    "eyebrow": "FAQ",
+    "title": "Common questions from property owners",
+    "viewAll": "View all questions"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "subtitle": "Clear answers for owners considering a direct sale of tenanted residential property.",
+    "items": [
+      {
+        "q": "Can I sell a property with existing tenants?",
+        "a": "Yes. Huurbaken focuses on rented residential property. Existing tenants are not necessarily an obstacle to a direct sale."
+      },
+      {
+        "q": "Do tenants need to move out?",
+        "a": "No. Under German tenancy law, residential lease agreements generally remain valid and transfer to the new owner. A sale does not terminate a tenant's lease."
+      },
+      {
+        "q": "How does property valuation work?",
+        "a": "We start with the details you share (location, type, units, occupancy). If the property may fit, we discuss further information needed for a considered offer — without inventing pressure tactics or guarantees."
+      },
+      {
+        "q": "How long does the process take?",
+        "a": "Initial review typically begins within a few business days. Overall timing depends on documentation, due diligence, and notarial scheduling in Germany."
+      },
+      {
+        "q": "Does requesting an offer create an obligation?",
+        "a": "No. Submitting an inquiry or discussing a potential offer is non-binding. A legal commitment arises only through a notarised purchase agreement."
+      },
+      {
+        "q": "Will my property be listed publicly?",
+        "a": "No. Inquiries are handled confidentially. We do not publish your property on listing portals."
+      },
+      {
+        "q": "Do you work with Dutch or international owners?",
+        "a": "Yes. Many owners of German residential holdings live in the Netherlands or abroad. We communicate in English and Dutch."
+      },
+      {
+        "q": "Is Huurbaken a broker?",
+        "a": "No. Huurbaken is positioned as a direct buyer of rented residential property, not a brokerage marketing your home to third parties."
+      }
+    ]
+  },
+  "ctaBand": {
+    "title": "Ready for a straightforward conversation about your property?",
+    "subtitle": "Request a free, confidential assessment — no obligation to sell.",
+    "cta": "Get a Free Property Offer"
+  },
+  "aboutPage": {
+    "eyebrow": "About Huurbaken",
+    "title": "A direct buyer for rented residential property in Germany",
+    "lead": "Huurbaken is a fictional brand created for this technical challenge: a company that buys rented homes and buildings directly from their owners — with privacy, structure, and respect for existing tenancies.",
+    "missionTitle": "What we stand for",
+    "missionBody": "Owners of tenanted property often need a quieter path than a public listing. We focus on clear acquisition conversations, bilingual support (English and Dutch), and processes that recognise German tenancy realities.",
+    "values": [
+      {
+        "title": "Clarity",
+        "body": "Plain explanations of each stage — no opaque jargon."
+      },
+      {
+        "title": "Respect for tenants",
+        "body": "Leases transfer; we evaluate homes with occupancy in mind."
+      },
+      {
+        "title": "Directness",
+        "body": "One counterparty. Fewer layers between you and a decision."
+      }
+    ]
+  },
+  "howPage": {
+    "eyebrow": "How it works",
+    "title": "From first message to notarial transfer",
+    "lead": "Every inquiry follows the same transparent path. You stay in control at each stage."
+  },
+  "contactPage": {
+    "eyebrow": "Contact",
+    "title": "Tell us about your property",
+    "lead": "Complete the form for a confidential assessment. Required fields help us respond accurately.",
+    "asideTitle": "Prefer email?",
+    "asideBody": "You can also write to inquiry@huurbaken.example (placeholder for this challenge).",
+    "hours": "We typically respond within 1–2 business days."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: March 2026",
+    "sections": [
+      {
+        "title": "Who we are",
+        "body": "This privacy notice applies to the fictional Huurbaken website built for a technical hiring challenge. Contact details submitted via forms are treated as test data unless you deploy this project with a real backend."
+      },
+      {
+        "title": "What we collect",
+        "body": "When you submit an inquiry we may process your name, email, phone, property address, property type, units, occupancy status, location, and optional notes — solely to respond to your request."
+      },
+      {
+        "title": "Legal basis",
+        "body": "Processing is based on your consent and our legitimate interest in responding to property inquiries you initiate."
+      },
+      {
+        "title": "Retention",
+        "body": "In this demo build, submissions are acknowledged by the application API and logged server-side for development. Configure email/CRM storage before any live use."
+      },
+      {
+        "title": "Your rights",
+        "body": "Depending on applicable law you may request access, correction, or deletion of personal data. For this challenge site, treat all submissions as disposable test data."
+      }
+    ]
+  },
+  "imprint": {
+    "title": "Imprint (Impressum)",
+    "intro": "Information according to § 5 TMG (placeholder for this fictional challenge brand).",
+    "sections": [
+      {
+        "title": "Company",
+        "body": "Huurbaken (fictional entity for technical challenge)\nDirect acquisition of rented residential property in Germany"
+      },
+      {
+        "title": "Contact",
+        "body": "Email: inquiry@huurbaken.example\nPhone: +49 (0) 000 000000 (placeholder)"
+      },
+      {
+        "title": "Responsible for content",
+        "body": "Content responsibility for this demo website rests with the project author submitting the Marstark challenge."
+      },
+      {
+        "title": "Disclaimer",
+        "body": "This website and brand are fictional. No real acquisition activity is offered. Form submissions are for demonstration only."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Direct purchase of rented residential properties in Germany.",
+    "company": "Company",
+    "nav": "Navigation",
+    "legal": "Legal",
+    "contactLabel": "Contact",
+    "email": "inquiry@huurbaken.example",
+    "phone": "+49 (0) 000 000000",
+    "disclaimer": "Huurbaken — fictional German direct property acquisition brand (technical challenge).",
+    "rights": "© {year} Huurbaken. Challenge demo only."
+  },
+  "common": {
+    "skip": "Skip to main content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  }
+}
