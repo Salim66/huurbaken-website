@@ -63,9 +63,10 @@ export default function Footer() {
           </h3>
           <ul className="space-y-2 text-sm text-white/80">
             <li>
-              <a href={`mailto:${t("email")}`}>{t("email")}</a>
+              <Link href="/contact" className="underline-offset-2 hover:underline">
+                {t("contactCta")}
+              </Link>
             </li>
-            <li>{t("phone")}</li>
           </ul>
         </div>
       </div>

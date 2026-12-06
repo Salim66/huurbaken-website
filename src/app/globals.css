@@ -91,7 +91,18 @@ h4,
 }
 
 .section-pad {
-  padding-block: clamp(3.75rem, 8vw, 6.5rem);
+  padding-block: clamp(3.5rem, 7.5vw, 6.25rem);
+}
+
+:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+}
+
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
 }
 
 .container-x {
@@ -110,7 +121,10 @@ h4,
   font-weight: 600;
   font-size: 0.95rem;
   padding: 0.9rem 1.4rem;
-  transition: background 180ms ease, box-shadow 180ms ease;
+  transition:
+    background 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
 }
 
 .btn-primary:hover {
@@ -118,10 +132,15 @@ h4,
   box-shadow: var(--shadow-soft);
 }
 
+.btn-primary:active {
+  transform: translateY(1px);
+}
+
 .btn-primary:disabled {
   opacity: 0.65;
   cursor: not-allowed;
   box-shadow: none;
+  transform: none;
 }
 
 .btn-secondary {
@@ -136,12 +155,86 @@ h4,
   font-weight: 600;
   font-size: 0.95rem;
   padding: 0.9rem 1.4rem;
-  transition: border-color 180ms ease, background 180ms ease;
+  transition:
+    border-color 180ms ease,
+    background 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
 }
 
 .btn-secondary:hover {
   border-color: var(--forest);
   background: white;
+  box-shadow: 0 8px 24px -18px rgba(16, 44, 39, 0.35);
+}
+
+.btn-secondary:active {
+  transform: translateY(1px);
+}
+
+.card-lift {
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card-lift:hover {
+    transform: translateY(-2px);
+  }
+
+  .btn-primary:hover,
+  .btn-secondary:hover {
+    transform: translateY(-1px);
+  }
+
+  .btn-primary:active,
+  .btn-secondary:active {
+    transform: translateY(1px);
+  }
+}
+
+.nav-link {
+  position: relative;
+  transition: color 180ms ease, background 180ms ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 6px;
+  height: 1.5px;
+  border-radius: 999px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 220ms ease;
+  opacity: 0.35;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .nav-link:not([aria-current="page"]):hover::after {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .card-lift,
+  .nav-link::after {
+    transition: none !important;
+  }
+
+  .btn-primary:hover,
+  .btn-secondary:hover,
+  .card-lift:hover {
+    transform: none !important;
+  }
 }
 
 .input-field {

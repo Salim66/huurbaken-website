@@ -40,7 +40,7 @@ export default function Header() {
                 href={link.href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "rounded-md px-3 py-2 text-sm font-medium transition",
+                  "nav-link rounded-md px-3 py-2 text-sm font-medium",
                   active
                     ? "bg-forest text-white"
                     : "text-body hover:bg-cream-soft hover:text-forest",

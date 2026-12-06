@@ -19,19 +19,20 @@
     "about": "About",
     "faq": "FAQ",
     "contact": "Contact",
-    "cta": "Get a Free Offer",
+    "cta": "Request My Free Offer",
     "privacy": "Privacy Policy",
     "imprint": "Imprint"
   },
   "hero": {
     "badge": "Germany · Direct residential acquisition",
     "title": "Sell Your Rented Property. Without the Hassle.",
-    "subtitle": "We purchase rented apartments and residential buildings directly from their owners. No tenant relocation required. No unnecessary complications. Just a straightforward process.",
-    "ctaPrimary": "Get a Free Property Offer",
+    "subtitle": "Sell your rented apartment or residential building directly to us. Avoid the uncertainty of a traditional property sale and explore a straightforward, confidential alternative — with no public listing required.",
+    "ctaPrimary": "Request My Free Offer",
     "ctaSecondary": "How It Works",
     "trust1": "Direct buyer — not a broker",
     "trust2": "Existing tenants can remain",
-    "trust3": "Non-binding first conversation"
+    "trust3": "Confidential assessment",
+    "trust4": "No obligation to request an offer"
   },
   "trust": {
     "eyebrow": "Why owners reach out",
@@ -139,14 +140,16 @@
     "title": "Get a free property offer",
     "subtitle": "Share the essentials. Our team reviews every inquiry directly — confidential and non-binding.",
     "bullets": [
-      "Free initial assessment",
-      "Existing tenants respected",
-      "No public listing required"
+      "Direct buyer — not a broker",
+      "Existing tenants can remain",
+      "No public listing required",
+      "No obligation to request an offer"
     ],
+    "privacyNote": "Your information is treated confidentially and used only to assess your property enquiry.",
     "stepLabel": "Step {current} of {total}",
-    "step1": "Your details",
-    "step2": "Your property",
-    "step3": "Review & send",
+    "step1": "Contact details",
+    "step2": "Property details",
+    "step3": "Additional information",
     "next": "Continue",
     "back": "Back",
     "name": "Full name",
@@ -186,16 +189,18 @@
     ],
     "city": "City or region",
     "cityPlaceholder": "e.g. Düsseldorf, Berlin, North Rhine-Westphalia",
-    "notes": "Additional information",
+    "cityError": "Please enter the city or region.",
+    "notes": "Additional message",
     "notesPlaceholder": "Anything helpful about tenancy, condition, timing, or questions",
-    "consent": "I agree that Huurbaken may process the details in this form solely to respond to my property inquiry. See Privacy Policy.",
+    "consent": "I agree that Huurbaken may process the details in this form solely to respond to my property inquiry.",
     "consentError": "Please accept the privacy consent to continue.",
     "consentLink": "Privacy Policy",
-    "submit": "Request free offer",
+    "submit": "Request My Free Offer",
     "submitting": "Sending…",
     "successTitle": "Thank you — your inquiry was received.",
-    "successBody": "Our acquisition team will review your details and contact you. This conversation is non-binding. (Demo: submissions are logged by the API; connect email/CRM before production.)",
-    "error": "Something went wrong. Please try again.",
+    "successBody": "Our acquisition team will review your details and contact you by email or phone. This conversation is non-binding.",
+    "error": "We could not send your inquiry. Please try again in a moment.",
+    "successDismiss": "Close",
     "fullPageLink": "Open the full inquiry form",
     "regionsTitle": "Prefer to start with a region?",
     "regionsHint": "Select a region to pre-fill the location field.",
@@ -255,7 +260,7 @@
   "ctaBand": {
     "title": "Ready for a straightforward conversation about your property?",
     "subtitle": "Request a free, confidential assessment — no obligation to sell.",
-    "cta": "Get a Free Property Offer"
+    "cta": "Request My Free Offer"
   },
   "aboutPage": {
     "eyebrow": "About Huurbaken",
@@ -287,8 +292,8 @@
     "eyebrow": "Contact",
     "title": "Tell us about your property",
     "lead": "Complete the form for a confidential assessment. Required fields help us respond accurately.",
-    "asideTitle": "Prefer email?",
-    "asideBody": "You can also write to inquiry@huurbaken.example (placeholder for this challenge).",
+    "asideTitle": "How we follow up",
+    "asideBody": "Use the inquiry form on this page. Our team responds via the contact details you provide.",
     "hours": "We typically respond within 1–2 business days."
   },
   "privacy": {
@@ -309,7 +314,7 @@
       },
       {
         "title": "Retention",
-        "body": "In this demo build, submissions are acknowledged by the application API and logged server-side for development. Configure email/CRM storage before any live use."
+        "body": "Inquiry submissions are processed by the website API and, when email delivery is configured, forwarded to the acquisition inbox for follow-up. Do not submit sensitive personal data beyond what is needed for an initial property assessment."
       },
       {
         "title": "Your rights",
@@ -319,23 +324,23 @@
   },
   "imprint": {
     "title": "Imprint (Impressum)",
-    "intro": "Information according to § 5 TMG (placeholder for this fictional challenge brand).",
+    "intro": "Huurbaken is a fictional brand created for a technical hiring challenge. The details below describe this demo website only.",
     "sections": [
       {
-        "title": "Company",
-        "body": "Huurbaken (fictional entity for technical challenge)\nDirect acquisition of rented residential property in Germany"
+        "title": "Service",
+        "body": "Huurbaken (fictional brand)\nDirect acquisition of rented residential property in Germany — demonstration website"
       },
       {
         "title": "Contact",
-        "body": "Email: inquiry@huurbaken.example\nPhone: +49 (0) 000 000000 (placeholder)"
+        "body": "Please use the website inquiry form to get in touch. No separate public phone number or postal address is published for this challenge demo."
       },
       {
         "title": "Responsible for content",
-        "body": "Content responsibility for this demo website rests with the project author submitting the Marstark challenge."
+        "body": "Content responsibility for this demo website rests with the project author submitting the challenge application."
       },
       {
         "title": "Disclaimer",
-        "body": "This website and brand are fictional. No real acquisition activity is offered. Form submissions are for demonstration only."
+        "body": "This website and brand are fictional. No real acquisition activity is offered. Form submissions are for demonstration and evaluation purposes only."
       }
     ]
   },
@@ -345,8 +350,7 @@
     "nav": "Navigation",
     "legal": "Legal",
     "contactLabel": "Contact",
-    "email": "inquiry@huurbaken.example",
-    "phone": "+49 (0) 000 000000",
+    "contactCta": "Request a free property offer",
     "disclaimer": "Huurbaken — fictional German direct property acquisition brand (technical challenge).",
     "rights": "© {year} Huurbaken. Challenge demo only."
   },

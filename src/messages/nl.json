@@ -17,21 +17,22 @@
     "home": "Home",
     "how": "Hoe het werkt",
     "about": "Over ons",
-    "faq": "FAQ",
+    "faq": "Veelgestelde vragen",
     "contact": "Contact",
-    "cta": "Gratis bod aanvragen",
+    "cta": "Vraag mijn gratis bod aan",
     "privacy": "Privacybeleid",
     "imprint": "Impressum"
   },
   "hero": {
     "badge": "Duitsland · Directe aankoop woonvastgoed",
     "title": "Verkoop uw verhuurde woning. Zonder gedoe.",
-    "subtitle": "Wij kopen verhuurde appartementen en woongebouwen rechtstreeks van eigenaren. Geen verhuizing van huurders nodig. Geen onnodige complicaties. Gewoon een helder proces.",
-    "ctaPrimary": "Vraag een gratis bod aan",
+    "subtitle": "Verkoop uw verhuurde appartement of woongebouw rechtstreeks aan ons. Vermijd de onzekerheid van een traditionele verkoop en ontdek een helder, vertrouwelijk alternatief — zonder openbare advertentie.",
+    "ctaPrimary": "Vraag mijn gratis bod aan",
     "ctaSecondary": "Hoe het werkt",
     "trust1": "Directe koper — geen makelaar",
     "trust2": "Bestaande huurders kunnen blijven",
-    "trust3": "Vrijblijvend eerste gesprek"
+    "trust3": "Vertrouwelijke beoordeling",
+    "trust4": "Geen verplichting om een bod aan te vragen"
   },
   "trust": {
     "eyebrow": "Waarom eigenaren contact opnemen",
@@ -139,14 +140,16 @@
     "title": "Vraag een gratis bod aan",
     "subtitle": "Deel de kerngegevens. Ons team beoordeelt elke aanvraag rechtstreeks — vertrouwelijk en vrijblijvend.",
     "bullets": [
-      "Gratis eerste beoordeling",
-      "Bestaande huurders gerespecteerd",
-      "Geen openbare advertentie nodig"
+      "Directe koper — geen makelaar",
+      "Bestaande huurders kunnen blijven",
+      "Geen openbare advertentie nodig",
+      "Geen verplichting om een bod aan te vragen"
     ],
+    "privacyNote": "Uw gegevens worden vertrouwelijk behandeld en uitsluitend gebruikt om uw woningaanvraag te beoordelen.",
     "stepLabel": "Stap {current} van {total}",
-    "step1": "Uw gegevens",
-    "step2": "Uw woning",
-    "step3": "Controleren & versturen",
+    "step1": "Contactgegevens",
+    "step2": "Woninggegevens",
+    "step3": "Aanvullende informatie",
     "next": "Verder",
     "back": "Terug",
     "name": "Volledige naam",
@@ -186,16 +189,18 @@
     ],
     "city": "Stad of regio",
     "cityPlaceholder": "bijv. Düsseldorf, Berlijn, Noordrijn-Westfalen",
-    "notes": "Aanvullende informatie",
+    "cityError": "Vul de stad of regio in.",
+    "notes": "Aanvullend bericht",
     "notesPlaceholder": "Bijvoorbeeld over huur, staat, timing of vragen",
-    "consent": "Ik ga ermee akkoord dat Huurbaken de gegevens in dit formulier uitsluitend gebruikt om op mijn woningaanvraag te reageren. Zie Privacybeleid.",
+    "consent": "Ik ga ermee akkoord dat Huurbaken de gegevens in dit formulier uitsluitend gebruikt om op mijn woningaanvraag te reageren.",
     "consentError": "Accepteer de privacytoestemming om verder te gaan.",
     "consentLink": "Privacybeleid",
-    "submit": "Gratis bod aanvragen",
+    "submit": "Vraag mijn gratis bod aan",
     "submitting": "Verzenden…",
     "successTitle": "Bedankt — wij hebben uw aanvraag ontvangen.",
-    "successBody": "Ons aankoopteam beoordeelt uw gegevens en neemt contact op. Dit gesprek is vrijblijvend. (Demo: inzendingen worden door de API gelogd; koppel e-mail/CRM vóór productie.)",
-    "error": "Er ging iets mis. Probeer het opnieuw.",
+    "successBody": "Ons aankoopteam beoordeelt uw gegevens en neemt per e-mail of telefoon contact op. Dit gesprek is vrijblijvend.",
+    "error": "Wij konden uw aanvraag niet verzenden. Probeer het zo opnieuw.",
+    "successDismiss": "Sluiten",
     "fullPageLink": "Open het volledige aanvraagformulier",
     "regionsTitle": "Liever starten met een regio?",
     "regionsHint": "Selecteer een regio om het locatieveld vooraf in te vullen.",
@@ -210,7 +215,7 @@
     ]
   },
   "faqPreview": {
-    "eyebrow": "FAQ",
+    "eyebrow": "Veelgestelde vragen",
     "title": "Veelgestelde vragen van eigenaren",
     "viewAll": "Bekijk alle vragen"
   },
@@ -255,7 +260,7 @@
   "ctaBand": {
     "title": "Klaar voor een helder gesprek over uw woning?",
     "subtitle": "Vraag een gratis, vertrouwelijke beoordeling aan — zonder verplichting tot verkoop.",
-    "cta": "Vraag een gratis bod aan"
+    "cta": "Vraag mijn gratis bod aan"
   },
   "aboutPage": {
     "eyebrow": "Over Huurbaken",
@@ -281,14 +286,14 @@
   "howPage": {
     "eyebrow": "Hoe het werkt",
     "title": "Van eerste bericht tot notariële overdracht",
-    "lead": "Elke aanvraag volgt hetzelfde transparante pad. U blijft in elke fase in control."
+    "lead": "Elke aanvraag volgt hetzelfde transparante pad. U blijft in elke fase zelf de controle houden."
   },
   "contactPage": {
     "eyebrow": "Contact",
     "title": "Vertel ons over uw woning",
     "lead": "Vul het formulier in voor een vertrouwelijke beoordeling. Verplichte velden helpen ons precies te reageren.",
-    "asideTitle": "Liever e-mail?",
-    "asideBody": "U kunt ook schrijven naar inquiry@huurbaken.example (placeholder voor deze challenge).",
+    "asideTitle": "Hoe wij opvolgen",
+    "asideBody": "Gebruik het aanvraagformulier op deze pagina. Ons team reageert via de contactgegevens die u invult.",
     "hours": "Wij reageren doorgaans binnen 1–2 werkdagen."
   },
   "privacy": {
@@ -297,7 +302,7 @@
     "sections": [
       {
         "title": "Wie wij zijn",
-        "body": "Dit privacybeleid geldt voor de fictieve Huurbaken-website gebouwd voor een technische hiring challenge. Contactgegevens via formulieren worden als testdata behandeld, tenzij u dit project met een echte backend inzet."
+        "body": "Dit privacybeleid geldt voor de fictieve Huurbaken-website gebouwd voor een technische challenge. Contactgegevens via formulieren worden als testdata behandeld, tenzij u dit project met een echte backend inzet."
       },
       {
         "title": "Wat wij verzamelen",
@@ -309,7 +314,7 @@
       },
       {
         "title": "Bewaartermijn",
-        "body": "In deze demobouw worden inzendingen door de API bevestigd en server-side gelogd voor ontwikkeling. Configureer e-mail/CRM vóór echt gebruik."
+        "body": "Aanvragen worden via de website-API verwerkt en, wanneer e-mailverzending is geconfigureerd, doorgestuurd naar de aankoopinbox voor opvolging. Dien geen gevoelige persoonsgegevens in die verder gaan dan nodig voor een eerste woningbeoordeling."
       },
       {
         "title": "Uw rechten",
@@ -319,23 +324,23 @@
   },
   "imprint": {
     "title": "Impressum",
-    "intro": "Informatie volgens § 5 TMG (placeholder voor dit fictieve challenge-merk).",
+    "intro": "Huurbaken is een fictief merk voor een technische challenge. Onderstaande informatie geldt uitsluitend voor deze demowebsite.",
     "sections": [
       {
-        "title": "Bedrijf",
-        "body": "Huurbaken (fictieve entiteit voor technische challenge)\nDirecte aankoop van verhuurd woonvastgoed in Duitsland"
+        "title": "Dienst",
+        "body": "Huurbaken (fictief merk)\nDirecte aankoop van verhuurd woonvastgoed in Duitsland — demowebsite"
       },
       {
         "title": "Contact",
-        "body": "E-mail: inquiry@huurbaken.example\nTelefoon: +49 (0) 000 000000 (placeholder)"
+        "body": "Neem contact op via het aanvraagformulier op de website. Voor deze challenge-demo wordt geen apart openbaar telefoonnummer of postadres gepubliceerd."
       },
       {
         "title": "Verantwoordelijk voor inhoud",
-        "body": "Inhoudelijke verantwoordelijkheid voor deze demowebsite ligt bij de projectauteur die de Marstark-challenge indient."
+        "body": "Inhoudelijke verantwoordelijkheid voor deze demowebsite ligt bij de projectauteur die de challenge-aanvraag indient."
       },
       {
         "title": "Disclaimer",
-        "body": "Deze website en dit merk zijn fictief. Er wordt geen echte aankoopactiviteit aangeboden. Formulierinzendingen zijn uitsluitend ter demonstratie."
+        "body": "Deze website en dit merk zijn fictief. Er wordt geen echte aankoopactiviteit aangeboden. Formulierinzendingen zijn uitsluitend bedoeld voor demonstratie en beoordeling."
       }
     ]
   },
@@ -345,8 +350,7 @@
     "nav": "Navigatie",
     "legal": "Juridisch",
     "contactLabel": "Contact",
-    "email": "inquiry@huurbaken.example",
-    "phone": "+49 (0) 000 000000",
+    "contactCta": "Vraag een gratis woningbod aan",
     "disclaimer": "Huurbaken — fictief Duits merk voor directe vastgoedaankoop (technische challenge).",
     "rights": "© {year} Huurbaken. Alleen challenge-demo."
   },
